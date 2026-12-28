@@ -75,6 +75,6 @@ urlencoding = "2.1"
 dotenvy = "0.15"
 chrono = { version = "0.4", features = ["serde"] }
 url = { version = "2.5", features = ["serde"] }
-pretty-simple-display = "0.1"
+pretty-simple-display = "0.2"
 tracing-subscriber = "0.3"
 serde_with = "3.23"
